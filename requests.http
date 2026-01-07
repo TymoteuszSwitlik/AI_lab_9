@@ -1,0 +1,46 @@
+### PUT – edycja osoby
+
+GET http://localhost:8080/api/people
+
+#GET http://localhost:8080/api/people/0
+#
+#GET http://localhost:8080/api/people/99
+#
+#
+#PUT http://localhost:8080/api/people
+#Content-Type: application/json
+#
+#{
+#  "firstName": "Andrzej",
+#  "familyName": "Markowski"
+#}
+#
+#POST http://localhost:PORT/api/people
+#Content-Type: application/json
+#
+#{
+#  "firstName": "Adam"
+#
+#
+#PUT http://localhost:PORT/api/people/0
+#Content-Type: application/json
+#
+#{
+#  "firstName": "Zmienione",
+#  "familyName": "Nazwisko"
+#}
+#
+#PUT http://localhost:PORT/api/people/999
+#Content-Type: application/json
+#
+#{
+#  "firstName": "Test",
+#  "familyName": "Error"
+#}
+#
+#
+#DELETE http://localhost:PORT/api/people/0
+#
+#
+#DELETE http://localhost:PORT/api/people/999
+
